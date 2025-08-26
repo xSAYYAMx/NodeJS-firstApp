@@ -35,7 +35,7 @@ const app = express();
 
 //middlewares
 app.use(express.static(path.join(path.resolve(), "public")));
-app.use(express.urlencoded({ extended: true }));
+app.use(express.urlencoded({ extended: true })); //for accessing body of form data
 app.use(cookieParser());
 
 //custom authentication middleware
